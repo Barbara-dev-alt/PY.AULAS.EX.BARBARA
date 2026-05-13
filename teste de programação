@@ -1,0 +1,65 @@
+# ==========================================================
+# Arquivo: analise_dados.py
+# Descrição:
+# Programa em Python para analisar o faturamento diário
+# de uma consultoria de TI.
+# ==========================================================
+
+
+# Lista de faturamento diário
+# Cada valor representa o faturamento de um dia
+faturamento = [1500, 2300, 800, 4500, 1200, 3100, 500]
+
+
+# ==========================================================
+# 1. Calcular o faturamento total
+# ==========================================================
+
+# A função sum() soma todos os valores da lista
+total = sum(faturamento)
+
+
+# ==========================================================
+# 2. Calcular a média de faturamento
+# ==========================================================
+
+# A função len() retorna a quantidade de itens da lista
+quantidade = len(faturamento)
+
+# A média é calculada dividindo o total pela quantidade
+media = total / quantidade
+
+
+# ==========================================================
+# 3. Exibir relatório de performance
+# ==========================================================
+
+# Exibe o título do relatório
+print("Relatório de Performance:")
+
+# Exibe o faturamento total formatado com duas casas decimais
+print(f"Faturamento Total: R$ {total:.2f}")
+
+# Exibe a média diária formatada com duas casas decimais
+print(f"Média Diária: R$ {media:.2f}")
+
+# Exibe uma linha separadora
+print("-" * 30)
+
+
+# ==========================================================
+# 4. Identificar dias com faturamento acima da média
+# ==========================================================
+
+# O laço FOR percorre cada valor da lista faturamento
+for valor in faturamento:
+
+    # Verifica se o faturamento do dia é maior que a média
+    if valor > media:
+
+        # Exibe mensagem para dias acima da média
+        print(f"Destaque Positivo: R$ {valor} (Acima da média)")
+
+    else:
+        # Exibe mensagem para dias abaixo ou iguais à média
+        print(f"Dia Normal: R$ {valor}")
